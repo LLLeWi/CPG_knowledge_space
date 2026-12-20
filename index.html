@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>중부경 | ChungPuGyeong (CPG)</title>
+
+  <!-- Typography: Inter + Noto Sans KR + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- KaTeX (수학·물리 수식 렌더링) -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"
+    crossorigin="anonymous"
+  />
+  <script
+    defer
+    src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"
+    crossorigin="anonymous"
+  ></script>
+  <script
+    defer
+    src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    crossorigin="anonymous"
+  ></script>
+
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="./" class="brand" id="brand-link" aria-label="홈으로 이동">
+        <span class="brand-mark">CPG</span>
+        <span class="brand-title" id="brand-title">중부경</span>
+      </a>
+
+      <nav id="global-nav" class="global-nav" aria-label="주요 메뉴"></nav>
+
+      <div class="header-controls">
+        <button type="button" id="lang-toggle" class="control-btn" aria-label="언어 전환">
+          EN
+        </button>
+        <button type="button" id="theme-toggle" class="control-btn" aria-label="테마 전환">
+          Dark
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="site-main" aria-live="polite"></main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-title">중부경 · ChungPuGyeong (CPG)</p>
+      <p class="footer-copy" id="footer-copy">
+        독립 연구자들의 공동 지식 아카이브 및 학술 에디토리얼 저널
+      </p>
+    </div>
+  </footer>
+
+  <script type="module" src="./assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "math",
+    "label": {
+      "ko": "수학",
+      "en": "Mathematics"
+    },
+    "description": {
+      "ko": "해석학, 선형대수, 기하학 등 수리적 구조와 증명을 탐구합니다.",
+      "en": "Exploring mathematical structures, analysis, linear algebra, and geometry."
+    },
+    "order": 1,
+    "visible": true
+  },
+  {
+    "id": "physics",
+    "label": {
+      "ko": "물리·과학",
+      "en": "Physics & Science"
+    },
+    "description": {
+      "ko": "고전·현대 물리학, 전자기학, 실험 분석과 자연과학 원리를 다룹니다.",
+      "en": "Covering classical and modern physics, electromagnetism, and experimental analysis."
+    },
+    "order": 2,
+    "visible": true
+  },
+  {
+    "id": "tech",
+    "label": {
+      "ko": "기술·전자",
+      "en": "Tech & Electronics"
+    },
+    "description": {
+      "ko": "반도체, 디스플레이, 하드웨어 아키텍처와 소프트웨어 구현을 기록합니다.",
+      "en": "Documenting semiconductors, displays, hardware architectures, and software systems."
+    },
+    "order": 3,
+    "visible": true
+  },
+  {
+    "id": "baseball",
+    "label": {
+      "ko": "야구",
+      "en": "Baseball"
+    },
+    "description": {
+      "ko": "야구 규칙과 메커니즘, 세이버메트릭스 기반 데이터 분석을 다룹니다.",
+      "en": "Analyzing baseball rules, mechanics, and sabermetric performance data."
+    },
+    "order": 4,
+    "visible": true
+  },
+  {
+    "id": "essays",
+    "label": {
+      "ko": "글과 생각",
+      "en": "Essays & Notes"
+    },
+    "description": {
+      "ko": "학문적 단상, 비평, 독서 기록과 에디토리얼 에세이를 아카이빙합니다.",
+      "en": "Archiving academic reflections, critiques, reading notes, and editorial essays."
+    },
+    "order": 5,
+    "visible": true
+  }
+]

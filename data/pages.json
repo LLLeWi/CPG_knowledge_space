@@ -1,0 +1,38 @@
+[
+  {
+    "id": "home",
+    "label": {
+      "ko": "홈",
+      "en": "Home"
+    },
+    "order": 1,
+    "visible": true
+  },
+  {
+    "id": "about",
+    "label": {
+      "ko": "소개",
+      "en": "About"
+    },
+    "order": 2,
+    "visible": true
+  },
+  {
+    "id": "members",
+    "label": {
+      "ko": "멤버",
+      "en": "Members"
+    },
+    "order": 3,
+    "visible": true
+  },
+  {
+    "id": "archive",
+    "label": {
+      "ko": "기고글",
+      "en": "Archive"
+    },
+    "order": 4,
+    "visible": true
+  }
+]

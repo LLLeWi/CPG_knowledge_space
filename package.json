@@ -1,0 +1,8 @@
+{
+  "name": "chungpugyeong-archive",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-posts.mjs"
+  }
+}

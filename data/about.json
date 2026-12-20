@@ -1,0 +1,46 @@
+{
+  "eyebrow": {
+    "ko": "ABOUT CHUNGPUGYEONG",
+    "en": "ABOUT CHUNGPUGYEONG"
+  },
+  "title": {
+    "ko": "서로 다른 전공의 시선이 교차하는 지식 아카이브",
+    "en": "A Collaborative Knowledge Archive Across Disciplines"
+  },
+  "lead": {
+    "ko": "중부경(ChungPuGyeong, CPG)은 세 명의 학생 연구자가 각자의 전공과 탐구 영역에서 길어 올린 분석과 사유를 엄밀하게 기록하는 공동 아카이브 플랫폼입니다.",
+    "en": "ChungPuGyeong (CPG) is a joint archive platform where three student researchers rigorously document analyses and reflections across their respective disciplines."
+  },
+  "principles": [
+    {
+      "title": {
+        "ko": "근거 중심의 서술",
+        "en": "Evidence-Driven Writing"
+      },
+      "body": {
+        "ko": "모든 기고글은 수리적 유도, 실험 데이터, 원전 인용 등 검증 가능한 논리적 토대 위에 작성됩니다.",
+        "en": "Every article is grounded in verifiable foundations such as mathematical derivations, experimental data, or primary sources."
+      }
+    },
+    {
+      "title": {
+        "ko": "학제 간 연결",
+        "en": "Cross-Disciplinary Synthesis"
+      },
+      "body": {
+        "ko": "수학·물리학의 기초 이론부터 전자공학 아키텍처, 사회 제도와 스포츠 통계까지 경계 없는 탐구를 지향합니다.",
+        "en": "We connect foundational mathematics and physics with electronics engineering, public policy, and sports analytics."
+      }
+    },
+    {
+      "title": {
+        "ko": "모듈형 아카이빙",
+        "en": "Modular Archiving"
+      },
+      "body": {
+        "ko": "완성도와 검증 기준을 충족한 원고만 선별 발행하며, 지속적인 개정과 보완을 통해 살아 있는 문서를 유지합니다.",
+        "en": "Only manuscripts meeting our editorial standards are published, maintained as living documents through ongoing revisions."
+      }
+    }
+  ]
+}

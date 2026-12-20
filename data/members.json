@@ -1,0 +1,108 @@
+[
+  {
+    "id": "cpg-team",
+    "type": "organization",
+    "monogram": "CPG",
+    "name": {
+      "ko": "중부경 편집위원회",
+      "en": "CPG Editorial Board"
+    },
+    "affiliation": {
+      "ko": "공동 명의 발행",
+      "en": "Collective Publication"
+    },
+    "role": {
+      "ko": "공식 공동 발행 주체",
+      "en": "Official Collective Publisher"
+    },
+    "bio": {
+      "ko": "세 연구자의 합동 리포트, 프로젝트 기록, 공지 등을 공식 명의로 발행합니다.",
+      "en": "The official collective name for joint reports, project records, and announcements."
+    },
+    "interests": [
+      "공동 연구",
+      "에디토리얼"
+    ],
+    "active": true
+  },
+  {
+    "id": "gnu-mathphys",
+    "type": "member",
+    "monogram": "HYK",
+    "name": {
+      "ko": "하윤기",
+      "en": "Yunki Ha"
+    },
+    "affiliation": {
+      "ko": "경상국립대학교 수학물리학부",
+      "en": "Gyeongsang National Univ. · Math & Physics"
+    },
+    "role": {
+      "ko": "공동 설립 · 수리·물리·전자 에디터",
+      "en": "Co-Founder · Math, Physics & Electronics Editor"
+    },
+    "bio": {
+      "ko": "수학과 물리학의 이론적 토대 위에서 디스플레이·반도체 소자 원리와 야구 세이버메트릭스 데이터를 탐구합니다.",
+      "en": "Explores display and semiconductor physics alongside baseball sabermetrics grounded in mathematics and physics."
+    },
+    "interests": [
+      "수학",
+      "물리·과학",
+      "기술·전자",
+      "야구"
+    ],
+    "active": true
+  },
+  {
+    "id": "cau-policy",
+    "type": "member",
+    "monogram": "PJS",
+    "name": {
+      "ko": "박준수",
+      "en": "PARK JUN SU"
+    },
+    "affiliation": {
+      "ko": "중앙대학교 공공인재학부",
+      "en": "Chung-Ang Univ. · Public Service"
+    },
+    "role": {
+      "ko": "공동 설립 · 정책·비평 에디터",
+      "en": "Co-Founder · Policy & Essay Editor"
+    },
+    "bio": {
+      "ko": "공공 정책과 사회 제도의 작동 원리를 분석하고, 시대적 쟁점에 대한 구조적 비평을 기록합니다.",
+      "en": "Analyzes public policy mechanisms and writes structural critiques on contemporary institutional issues."
+    },
+    "interests": [
+      "글과 생각",
+      "야구"
+    ],
+    "active": true
+  },
+  {
+    "id": "pnu-convergence",
+    "type": "member",
+    "monogram": "KTH",
+    "name": {
+      "ko": "김태휘",
+      "en": "KIM TAE HWI"
+    },
+    "affiliation": {
+      "ko": "부산대학교 첨단융합학부",
+      "en": "Pusan National Univ. · Advanced Convergence"
+    },
+    "role": {
+      "ko": "공동 설립 · 첨단기술·융합 에디터",
+      "en": "Co-Founder · Convergence Tech Editor"
+    },
+    "bio": {
+      "ko": "차세대 컴퓨팅과 융합 공학 시스템을 연구하며, 복잡한 기술 개념을 명료한 언어로 풀어냅니다.",
+      "en": "Researches next-generation computing and engineering systems, translating complex technology into clear writing."
+    },
+    "interests": [
+      "기술·전자",
+      "물리·과학"
+    ],
+    "active": true
+  }
+]
